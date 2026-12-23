@@ -45,12 +45,14 @@ class TestCaptchaVerification(unittest.TestCase):
         self,
         server="https://api.friendlycaptcha.com/api/v1/siteverify",
         username="test-sitekey",
-        password="test-secret",
+        secret_value="test-value",
         timeout=DEFAULT_CAPTCHA_TIMEOUT,
     ):
         api.portal.set_registry_record("server", server, interface=ICaptchaSettings)
         api.portal.set_registry_record("username", username, interface=ICaptchaSettings)
-        api.portal.set_registry_record("password", password, interface=ICaptchaSettings)
+        api.portal.set_registry_record(
+            "password", secret_value, interface=ICaptchaSettings
+        )
         api.portal.set_registry_record("timeout", timeout, interface=ICaptchaSettings)
 
     def test_captcha_verify_browser_view_is_not_registered(self):
@@ -194,7 +196,7 @@ class TestCaptchaVerification(unittest.TestCase):
                 self.assertEqual(json.loads(raw.decode("utf-8")), {"success": False})
 
     def test_unconfigured_credentials_skip_outbound_request(self):
-        self._configure_captcha(username="", password="")
+        self._configure_captcha(username="", secret_value="")
         request = self.request.clone()
         request.form["solution"] = "valid-solution"
         view = Captcha(self.portal, request)
