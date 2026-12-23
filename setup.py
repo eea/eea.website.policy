@@ -50,6 +50,8 @@ setup(
         "eea.progress.editing",
         "eea.api.dataconnector",
         "collective.volto.subsites",
+        "plone.restapi",
+        "requests",
     ],
     extras_require={
         "test": [

@@ -1,6 +1,18 @@
 Changelog
 =========
 
+5.0 - (2026-12-23)
+---------------------------
+* Breaking: Require ``eea.kitkat >= 9.0`` and ``eea.api.dataconnector >= 15.0``.
+  [eea]
+* Feature: Move Friendly Captcha control panel and ``@captchaverify`` /
+  ``@captchakey`` REST API services from ``eea.kitkat`` (with settings
+  migration upgrade step, 5s default timeout, and request/response validation)
+  and Flourish visualization views and FTI from ``eea.api.dataconnector``
+  (with request timeouts, size limits, and path/content-type validation),
+  scoped to ``IEeaWebsitePolicyLayer``.
+  [avoinea - refs #312338]
+
 4.6 - (2026-09-30)
 ---------------------------
 * Change: Remove epanet_our_group action and introduce children_sort_on fields

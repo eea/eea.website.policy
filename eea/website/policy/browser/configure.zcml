@@ -17,4 +17,29 @@
     permission="zope2.View"
     />
 
+  <browser:page
+    name="captcha-controlpanel"
+    for="Products.CMFPlone.interfaces.IPloneSiteRoot"
+    layer="eea.website.policy.interfaces.IEeaWebsitePolicyLayer"
+    class=".captcha.ControlPanelView"
+    permission="cmf.ManagePortal"
+    />
+
+  <browser:page
+    name="flourish"
+    for="*"
+    layer="eea.website.policy.interfaces.IEeaWebsitePolicyLayer"
+    class=".flourish.FlourishDownload"
+    permission="zope2.View"
+    />
+
+  <browser:page
+    name="flourish_upload"
+    for="*"
+    layer="eea.website.policy.interfaces.IEeaWebsitePolicyLayer"
+    template="pt/flourish_upload.pt"
+    class=".flourish.FlourishUpload"
+    permission="cmf.ManagePortal"
+    />
+
 </configure>

@@ -12,6 +12,17 @@ The eea.website.policy is a Plone add-on
 
 .. contents::
 
+Upgrade
+=======
+**5.0 (Breaking)**
+
+- Requires ``eea.kitkat >= 9.0`` and ``eea.api.dataconnector >= 15.0``
+- Friendly Captcha (``@@captcha-controlpanel``, ``@captchaverify``,
+  ``@captchakey``) and Flourish (``@@flourish``, ``@@flourish_upload``,
+  ``flourish_visualization``) now live in ``eea.website.policy`` and are scoped
+  to ``IEeaWebsitePolicyLayer``
+- Run pending upgrades on ``eea.website.policy`` before ``eea.kitkat`` to
+  migrate existing Friendly Captcha registry settings automatically
 
 Main features
 =============
