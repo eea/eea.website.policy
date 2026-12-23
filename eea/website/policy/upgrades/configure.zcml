@@ -4,6 +4,23 @@
   i18n_domain="eea">
 
   <genericsetup:upgradeSteps
+    source="5.1"
+    destination="5.2"
+    profile="eea.website.policy:default">
+
+    <genericsetup:upgradeDepends
+      title="Register captcha settings in registry"
+      import_steps="plone.app.registry"
+      />
+
+    <genericsetup:upgradeStep
+      title="Migrate captcha settings from eea.kitkat"
+      handler="eea.website.policy.upgrades.evolve52.migrate_captcha_settings"
+      />
+
+  </genericsetup:upgradeSteps>
+
+  <genericsetup:upgradeSteps
     source="5.0"
     destination="5.1"
     profile="eea.website.policy:default">

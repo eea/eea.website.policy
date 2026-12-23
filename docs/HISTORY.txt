@@ -3,6 +3,13 @@ Changelog
 
 4.7-dev0 - (unreleased)
 ---------------------------
+* Feature: Move Friendly Captcha control panel and ``@captchaverify`` /
+  ``@captchakey`` REST API services from ``eea.kitkat`` (with settings
+  migration upgrade step, 5s default timeout, and request/response validation)
+  and Flourish visualization views and FTI from ``eea.api.dataconnector``
+  (with request timeouts, size limits, and path/content-type validation),
+  scoped to ``IEeaWebsitePolicyLayer``.
+  [avoinea - refs #312338]
 
 4.6 - (2026-09-30)
 ---------------------------
