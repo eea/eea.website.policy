@@ -1,8 +1,10 @@
 Changelog
 =========
 
-4.7-dev0 - (unreleased)
+5.0-dev0 - (unreleased)
 ---------------------------
+* Breaking: Require ``eea.kitkat >= 9.0`` and ``eea.api.dataconnector >= 15.0``.
+  [eea]
 * Feature: Move Friendly Captcha control panel and ``@captchaverify`` /
   ``@captchakey`` REST API services from ``eea.kitkat`` (with settings
   migration upgrade step, 5s default timeout, and request/response validation)
