@@ -1,7 +1,7 @@
 Changelog
 =========
 
-5.0-dev0 - (unreleased)
+5.0 - (2026-12-23)
 ---------------------------
 * Breaking: Require ``eea.kitkat >= 9.0`` and ``eea.api.dataconnector >= 15.0``.
   [eea]
